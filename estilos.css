@@ -1,0 +1,197 @@
+/* estilos basicos , reciclado de tareas anteriores*/
+* 
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* variables color */
+:root {
+    --azul: #1e3a8a;
+    --azul-claro: #3b82f6;
+    --naranja: #f97316;
+    --gris-fondo: #f1f5f9;
+    --gris-borde: #cbd5e1;
+}
+
+/* cuerpo body */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--gris-fondo);
+    color: #1f2933;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    line-height: 1.5;
+}
+
+/* contenedor principal main */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* titulos */
+h1 {
+    text-align: center;
+    color: var(--azul);
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--azul-claro);
+    margin-bottom: 10px;
+}
+
+/* formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* secciones */
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* inputs */
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* focus */
+input:focus, select:focus, textarea:focus {
+    border-color: var(--azul-claro);
+    outline: none;
+    box-shadow: 0 0 5px rgba(59,130,246,0.5);
+}
+
+/* labels */
+label {
+    font-size: 14px;
+}
+
+/* botones */
+button {
+    padding: 12px;
+    background: var(--naranja);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover boton */
+button:hover {
+    background: #ea580c;
+}
+
+/* mensajes de error */
+.error {
+    border: 2px solid red;
+}
+
+/* mensajes de error texto */
+small {
+    color: red;
+    font-size: 12px;
+}
+
+/* mensaje de exito */
+.success {
+    margin-top: 15px;
+    padding: 10px;
+    background: #dcfce7;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+    border-radius: 5px;
+}
+
+/* MENU */
+nav {
+    background: var(--azul);
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--naranja);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: var(--azul);
+    color: white;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: var(--azul);
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--gris-borde);
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* pagina responsiva */
+@media (max-width: 600px) {
+    main {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

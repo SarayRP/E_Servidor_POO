@@ -1,0 +1,26 @@
+[
+    {
+        "nombre": "Saray",
+        "apellidos": "Rey Perez",
+        "email": "srp1013@fpmetrodora.com",
+        "telefono": "123456789",
+        "dni": "12345678A",
+        "password": "Administrador123"
+    },
+    {
+        "nombre": "Reynaldo",
+        "apellidos": "Mu\u00f1oz",
+        "email": "ReynaldoM@ejemplo.com",
+        "telefono": "123456789",
+        "dni": "12345678B",
+        "password": "Reynaldo123"
+    },
+    {
+        "nombre": "Fulanito",
+        "apellidos": "Uno uno",
+        "email": "Fulanito1@ejemplo.com",
+        "telefono": "123456789",
+        "dni": "12345678C",
+        "password": "Fulanito123"
+    }
+]
